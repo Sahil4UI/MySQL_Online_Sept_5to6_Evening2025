@@ -1,0 +1,98 @@
+1️⃣ Tables & Sample Data
+Department Table
+CREATE TABLE Department (
+    DeptID INT PRIMARY KEY,
+    DeptName VARCHAR(30) NOT NULL,
+    Location VARCHAR(30)
+);
+
+INSERT INTO Department (DeptID, DeptName, Location) VALUES
+(1, 'HR', 'Mumbai'),
+(2, 'IT', 'Bangalore'),
+(3, 'Sales', 'Pune'),
+(4, 'Finance', 'Delhi'),
+(5, 'Marketing', 'Chennai');
+
+Employee Table
+CREATE TABLE Employee (
+    EmpID INT PRIMARY KEY,
+    EmpName VARCHAR(30),
+    Salary INT,
+    DeptID INT,
+    JoinDate DATE,
+    FOREIGN KEY (DeptID) REFERENCES Department(DeptID)
+);
+
+INSERT INTO Employee (EmpID, EmpName, Salary, DeptID, JoinDate) VALUES
+(101, 'Ravi Kumar', 35000, 1, '2018-05-10'),
+(102, 'Priya Sharma', 45000, 2, '2019-07-15'),
+(103, 'Ankit Verma', 25000, 3, '2020-01-20'),
+(104, 'Neha Singh', 55000, 2, '2017-03-12'),
+(105, 'Rahul Jain', 30000, 3, '2016-11-01'),
+(106, 'Pooja Mehta', 40000, 1, '2021-02-18'),
+(107, 'Sandeep Yadav', 60000, 4, '2015-09-25'),
+(108, 'Alok Gupta', 20000, 5, '2022-08-30'),
+(109, 'Simran Kaur', 50000, 2, '2019-12-05'),
+(110, 'Vikram Patil', 15000, 3, '2023-01-10');
+
+2️⃣ Mixed 30 Assignment Questions
+
+Add a column Email in Employee table.
+
+Increase salary of all employees by 10%.
+
+Delete employees whose salary < 20,000.
+
+Find average salary of each department.
+
+Update location of HR department to Delhi.
+
+Rename column Salary to Monthly_Salary.
+
+Count number of employees in each department.
+
+Delete all employees from Sales department.
+
+Update department of employees whose salary > 50,000 to IT.
+
+Find total salary department-wise.
+
+Drop the column JoinDate from Employee table.
+
+Show departments where average salary > 40,000.
+
+Set email of employees in DeptID = 2 as @company.com.
+
+Delete department Finance (ensure no employees exist).
+
+Add a new column Bonus in Employee table.
+
+Update salary = 0 for employees with DeptID IS NULL.
+
+Count employees having salary > 40,000.
+
+Show department having maximum employees.
+
+Change location of Marketing department to Hyderabad.
+
+Delete employees who joined before 2017.
+
+Increase salary of IT department employees by 5%.
+
+Rename column DeptName in Department to Department_Name.
+
+Delete all records from Employee table (without dropping table).
+
+Show total salary of employees earning > 30,000.
+
+Find average salary of employees in Sales department.
+
+Update salary of employee Ravi Kumar to 38,000.
+
+Add a NOT NULL constraint on Email column of Employee.
+
+Count employees in each location of Department.
+
+Delete employees whose DeptID = 5.
+
+Update DeptID = 3 to DeptID = 2 for all employees in Sales.
